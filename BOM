@@ -1,0 +1,124 @@
+# GX-IM98 AESA Radar System - Bill of Materials
+
+## Production Multiplier: x4 Units
+
+---
+
+## 1. GNSS/GPS Receivers (12 total × 4 = 48 units)
+
+| Reference | Qty | Part Number | Footprint | Datasheet |
+|-----------|-----|-------------|-----------|-----------|
+| IC1-IC4 | 4 | ZED-F20P-00B | ZEDF20P00B | [Link](https://www.mouser.ph/ProductDetail/u-blox/ZED-F20P-00B) |
+| IC5-IC8 | 4 | ZED-F9P-01B | ZEDF9P01B | [Link](https://www.u-blox.com/sites/default/files/ZED-F9P_DataSheet_%28UBX-17051259%29.pdf) |
+| IC9-IC12 | 4 | DAN-F10N-00B | DANF10N00B | [Link](https://content.u-blox.com/sites/default/files/documents/DAN-F10N_DataSheet_UBXDOC-963802114-13074.pdf) |
+
+## 2. Radar Signal Processing
+
+| Reference | Qty | Part Number | Footprint | Datasheet |
+|-----------|-----|-------------|-----------|-----------|
+| U1-U2 | 2 | AWR1642ABIGABLQ1 | ABL0161B | [Link](https://www.ti.com/lit/gpn/awr1642) |
+| U5-U6 | 2 | IWR6843ARQGALP | BGA180_IWR6843ARQGALP_TEX | [Link](https://www.ti.com/lit/gpn/iwr6843aop) |
+
+## 3. Processor & Control
+
+| Reference | Qty | Part Number | Footprint | Datasheet |
+|-----------|-----|-------------|-----------|-----------|
+| U3-U4 | 2 | TMS5703137CGWTMEP | ZWT337_TEX | [Link](https://www.ti.com/lit/gpn/tms570ls3137-ep) |
+
+## 4. Phased Array Control (AESAR)
+
+| Reference | Qty | Part Number | Footprint | Datasheet |
+|-----------|-----|-------------|-----------|-----------|
+| U7-U10 | 4 | ADAR1000ACCZN | CC-88-1_ADI | [Link](https://www.analog.com/media/en/technical-documentation/data-sheets/ADAR1000.pdf) |
+
+## 5. RF Transceivers
+
+| Reference | Qty | Part Number | Footprint | Datasheet |
+|-----------|-----|-------------|-----------|-----------|
+| U11-U12 | 2 | AD9361BBCZ-CSL | BC-144-7_ADI-M | [Link](https://www.analog.com/media/en/technical-documentation/data-sheets/ad9361s-csh.pdf) |
+| U74-U77 | 4 | ADRV9009BBCZ | BC_196_13 | [Link](https://www.analog.com/media/en/technical-documentation/data-sheets/ADRV9009.pdf) |
+| U110-U113 | 4 | AD9361BBCZ-CSL | BC-144-7_ADI-M | [Link](https://www.analog.com/media/en/technical-documentation/data-sheets/ad9361s-csh.pdf) |
+
+## 6. Frequency Synthesis & PLL
+
+| Reference | Qty | Part Number | Footprint | Datasheet |
+|-----------|-----|-------------|-----------|-----------|
+| U17-U20 | 4 | ADF4159WCCPZ | CP_24_10-M | [Link](https://www.analog.com/media/en/technical-documentation/data-sheets/ADF4159.pdf) |
+| U21-U24 | 4 | ADF5904ACPZ | CP-32-12_ADI-M | [Link](https://www.analog.com/media/en/technical-documentation/data-sheets/ADF5904.pdf) |
+| U25-U28 | 4 | ADF5901WCCPZ | CP-32-12_ADI-M | [Link](https://www.analog.com/media/en/technical-documentation/data-sheets/ADF5901.pdf) |
+| U33,U35-U37 | 4 | ADF5355BCPZ | CP-32-12_ADI-M | [Link](https://www.analog.com/media/en/technical-documentation/data-sheets/ADF5355.pdf) |
+| U82-U85 | 4 | ADF4382ABCCZ | CC-48-10_ADI-M | [Link](https://www.analog.com/media/en/technical-documentation/data-sheets/ADF4382ABCCZ) |
+
+## 7. DAC/ADC & Signal Chain
+
+| Reference | Qty | Part Number | Footprint | Datasheet |
+|-----------|-----|-------------|-----------|-----------|
+| U29-U32 | 4 | AD9988BBPZ-4D4AC | BP-324-3_ADI | [Link](https://www.analog.com/media/en/technical-documentation/data-sheets/ad9988.pdf) |
+| U78-U81 | 4 | AD9986BBPZ-4D2AC | BP-324-3_ADI-M | [Link](https://www.analog.com/media/en/technical-documentation/data-sheets/ad9986.pdf) |
+| U102-U105 | 4 | AD9081BBPZ-4D4AC | BP-324-3_ADI-M | [Link](https://www.analog.com/media/en/technical-documentation/data-sheets/AD9081.pdf) |
+
+## 8. RF Amplifiers & Modulators
+
+| Reference | Qty | Part Number | Footprint | Datasheet |
+|-----------|-----|-------------|-----------|-----------|
+| U13-U16 | 4 | ADTR1107ACCZ | CC-24-8_ADI-M | [Link](https://www.analog.com/media/en/technical-documentation/data-sheets/ADTR1107.pdf) |
+| U38-U41 | 4 | HMC8410LP2FE | CP_6_9_ADI | [Link](https://www.analog.com/media/en/technical-documentation/data-sheets/HMC8410.pdf) |
+| U66,U71-U73 | 4 | HMC952ALP5GE | CP_24_20_ADI-M | [Link](https://www.analog.com/media/en/technical-documentation/data-sheets/HMC952ALP5GE) |
+| U94-U97 | 4 | ADL8154ACPZN | CP-8-30_ADI-M | [Link](https://www.analog.com/media/en/technical-documentation/data-sheets/ADL8154ACPZN) |
+
+## 9. Sensors (IMU/Gyro)
+
+| Reference | Qty | Part Number | Footprint | Datasheet |
+|-----------|-----|-------------|-----------|-----------|
+| U86-U89 | 4 | ADXRS646TBGZ-EP | BG-32-3_ADI-M | [Link](https://www.analog.com/media/en/technical-documentation/data-sheets/ADXRS646-EP.pdf) |
+| U90-U93 | 4 | ADIS16477-3BMLZ | ML_44_1 | [Link](https://www.analog.com/media/en/technical-documentation/data-sheets/ADIS16477.pdf) |
+| U118-U121 | 4 | ADXL357BEZ | E_14_1_ADI-M | [Link](https://www.analog.com/media/en/technical-documentation/data-sheets/ADXL356-357.pdf) |
+
+## 10. RF Integrated Circuits (Value TBD)
+
+| Reference | Qty | Part Number | Footprint | Notes |
+|-----------|-----|-------------|-----------|-------|
+| IC13-IC16 | 4 | TBD | ADL8120ACPZN:SON50P200X200X90-9N | Pending |
+| IC17-IC20 | 4 | TBD | ADRV9006BBCZ:BGA196 | Pending |
+| IC21-IC24 | 4 | TBD | MMC34160PJ | Pending |
+| U34,U50-U53 | 5 | TBD | ADRF5020BCCZN:PQFN40P300X300X77-21N | Pending |
+| U46-U49 | 4 | TBD | ADF5356BCPZ:QFN50P500X500X80-33N | Pending |
+| U114-U117 | 4 | TBD | AD9364BBCZ:BGA144 | Pending |
+| U122-U125 | 4 | TBD | ADIS16470AMLZ | Pending |
+
+## 11. Support ICs & Interfaces
+
+| Reference | Qty | Part Number | Footprint | Notes |
+|-----------|-----|-------------|-----------|-------|
+| U54-U57 | 4 | TBD | ADUM3151BRSZ:SOP65P780X200-20N | Isolation |
+| U58-U61 | 4 | TBD | KSZ9031RNXIA-TR | Ethernet PHY |
+| U62-U65 | 4 | TBD | PCA9517DGKR | Level Shifter |
+| U67-U70 | 4 | TBD | TXS0108EQPWRQ1 | Logic Level Conv. |
+| U42-U45 | 4 | TBD | MPLS8-US:CINTERION | Modem |
+| U106-U109 | 4 | ADMV8526ACCZ | LGA40_CC-40-10_ADI | [Link](https://www.analog.com/media/en/technical-documentation/data-sheets/admv8526.pdf) |
+
+## 12. Connectors
+
+| Reference | Qty | Part Number | Footprint | Notes |
+|-----------|-----|-------------|-----------|-------|
+| J1-J4 | 4 | TBD | CLM-112-02-XX-D | RF/Antenna |
+| J5-J12 | 8 | TBD | MDT320M01501:AMPHENOL | Data |
+
+---
+
+## Summary Statistics
+
+| Category | Unit Count | × 4 Production | Est. Value |
+|----------|-----------|----------------|-----------|
+| GPS Receivers | 12 | 48 | High |
+| Radar ICs | 2 | 8 | Very High |
+| Transceivers | 10 | 40 | Critical |
+| Synthesizers | 8 | 32 | High |
+| DAC/ADC | 3 | 12 | High |
+| Sensors | 11 | 44 | Medium |
+| Support ICs | ~25 | 100 | Medium |
+| **TOTAL** | **~71** | **~284** | **Premium** |
+
+---
+
+**Status:** Ready for schematic design | Next: Power distribution & thermal analysis
